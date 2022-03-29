@@ -1,4 +1,10 @@
-Welcome to the ticker, a trivial counter app.
+# ticker
 
-![ticker](https://user-images.githubusercontent.com/33316703/160700519-d9134c76-e88a-4fe5-8de8-dd72febdd023.png)
+- a trivial counter app
+
+- built with [Flutter](https://flutter.dev/)
+
+- inspired by the following rough sketch
+
+![](https://user-images.githubusercontent.com/33316703/160700519-d9134c76-e88a-4fe5-8de8-dd72febdd023.png)
 
